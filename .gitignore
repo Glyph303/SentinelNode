@@ -1,0 +1,14 @@
+# Ignore large data files
+data/*.csv
+data/*.zip
+
+# Ignore generated outputs
+output/*.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
